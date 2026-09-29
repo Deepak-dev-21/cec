@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Registration Form</h1>
+
+    <form id="registrationForm">
+
+        <!-- ================= PERSONAL INFORMATION ================= -->
+
+        <h2>Personal Information</h2>
+
+        <label for="student_name">
+            Student Name:
+        </label>
+
+        <input
+            type="text"
+            id="student_name"
+            name="student_name"
+            placeholder="Enter your name"
+            required
+        >
+
+
+        <label for="dob">
+            Date of Birth:
+        </label>
+
+        <input
+            type="date"
+            id="dob"
+            name="dob"
+            required
+        >
+
+
+        <label>Gender:</label>
+
+        <div class="radio-group">
+
+            <label>
+                <input
+                    type="radio"
+                    name="gender"
+                    value="Male"
+                    required
+                >
+                Male
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="gender"
+                    value="Female"
+                >
+                Female
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="gender"
+                    value="Other"
+                >
+                Other
+            </label>
+
+        </div>
+
+
+        <!-- ================= CONTACT INFORMATION ================= -->
+
+        <h2>Contact Information</h2>
+
+        <label for="email">
+            Email:
+        </label>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter email"
+            required
+        >
+
+
+        <label for="mobile">
+            Mobile Number:
+        </label>
+
+        <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            placeholder="Enter 10 digit mobile number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+        >
+
+
+        <!-- ================= ADDRESS ================= -->
+
+        <h2>Address</h2>
+
+        <label for="address">
+            Address:
+        </label>
+
+        <textarea
+            id="address"
+            name="address"
+            rows="5"
+            placeholder="Enter your address"
+        ></textarea>
+
+
+        <label for="city">
+            City:
+        </label>
+
+        <input
+            type="text"
+            id="city"
+            name="city"
+            placeholder="Enter your city"
+        >
+
+
+        <label for="state">
+            State:
+        </label>
+
+        <select
+            id="state"
+            name="state"
+        >
+
+            <option value="">
+                -- Select State --
+            </option>
+
+            <option value="Kerala">
+                Kerala
+            </option>
+
+            <option value="Tamil Nadu">
+                Tamil Nadu
+            </option>
+
+            <option value="Karnataka">
+                Karnataka
+            </option>
+
+            <option value="Andhra Pradesh">
+                Andhra Pradesh
+            </option>
+
+            <option value="Telangana">
+                Telangana
+            </option>
+
+        </select>
+
+
+        <label for="pincode">
+            PIN Code:
+        </label>
+
+        <input
+            type="text"
+            id="pincode"
+            name="pincode"
+            placeholder="Enter PIN code"
+            maxlength="6"
+            pattern="[0-9]{6}"
+        >
+
+
+        <!-- ================= ACADEMIC QUALIFICATION ================= -->
+
+        <h2>Academic Qualification</h2>
+
+        <label for="qualification">
+            Qualification:
+        </label>
+
+        <select
+            id="qualification"
+            name="qualification"
+        >
+
+            <option value="">
+                -- Select Qualification --
+            </option>
+
+            <option value="10th">
+                10th
+            </option>
+
+            <option value="12th">
+                12th
+            </option>
+
+            <option value="Diploma">
+                Diploma
+            </option>
+
+            <option value="Degree">
+                Degree
+            </option>
+
+            <option value="Post Graduation">
+                Post Graduation
+            </option>
+
+        </select>
+
+
+        <label for="percentage">
+            Percentage / Grade:
+        </label>
+
+        <input
+            type="text"
+            id="percentage"
+            name="percentage"
+            placeholder="Enter percentage or grade"
+        >
+
+
+        <!-- ================= COURSE SELECTION ================= -->
+
+        <h2>Course Selection</h2>
+
+        <label for="course">
+            Select Course:
+        </label>
+
+        <select
+            id="course"
+            name="course"
+            required
+        >
+
+            <option value="">
+                -- Select Course --
+            </option>
+
+            <option value="BCA">
+                BCA
+            </option>
+
+            <option value="B.Sc Computer Science">
+                B.Sc Computer Science
+            </option>
+
+            <option value="B.Com">
+                B.Com
+            </option>
+
+            <option value="B.A">
+                B.A
+            </option>
+
+            <option value="BBA">
+                BBA
+            </option>
+
+        </select>
+
+
+        <!-- ================= ACCOUNT DETAILS ================= -->
+
+        <h2>Account Details</h2>
+
+        <label for="password">
+            Password:
+        </label>
+
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter password"
+            required
+        >
+
+
+        <label for="confirm_password">
+            Confirm Password:
+        </label>
+
+        <input
+            type="password"
+            id="confirm_password"
+            name="confirm_password"
+            placeholder="Confirm password"
+            required
+        >
+
+
+        <!-- ================= DOCUMENT UPLOAD ================= -->
+
+        <h2>Document Upload</h2>
+
+        <label for="photo">
+            Upload Photo:
+        </label>
+
+        <input
+            type="file"
+            id="photo"
+            name="photo"
+            accept="image/*"
+        >
+
+
+        <label for="certificate">
+            Upload Certificate:
+        </label>
+
+        <input
+            type="file"
+            id="certificate"
+            name="certificate"
+            accept=".pdf,.jpg,.jpeg,.png"
+        >
+
+
+        <!-- ================= TRANSFER CERTIFICATE ================= -->
+
+        <h2>Transfer Certificate</h2>
+
+        <label for="tc_date">
+            Date of TC:
+        </label>
+
+        <input
+            type="date"
+            id="tc_date"
+            name="tc_date"
+        >
+
+
+        <!-- ================= BUTTONS ================= -->
+
+        <div class="buttons">
+
+            <button
+                type="submit"
+                class="submit-btn"
+            >
+                Submit
+            </button>
+
+            <button
+                type="reset"
+                class="reset-btn"
+            >
+                Reset
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+
+<script>
+
+document
+    .getElementById("registrationForm")
+    .addEventListener("submit", function(event) {
+
+        // Stop normal form submission
+        event.preventDefault();
+
+
+        // Get password values
+        const password =
+            document.getElementById("password").value;
+
+        const confirmPassword =
+            document.getElementById("confirm_password").value;
+
+
+        // Check whether passwords match
+        if (password !== confirmPassword) {
+
+            alert("Passwords do not match!");
+
+            return;
+        }
+
+
+        // Create FormData
+        const formData = new FormData(this);
+
+
+        // Create student object
+        const studentData = {};
+
+
+        // Read form values
+        formData.forEach(function(value, key) {
+
+            /*
+                Passwords are not stored.
+            */
+
+            if (
+                key === "password" ||
+                key === "confirm_password"
+            ) {
+                return;
+            }
+
+
+            /*
+                For uploaded files,
+                store only the file name.
+            */
+
+            if (value instanceof File) {
+
+                studentData[key] = value.name;
+
+            } else {
+
+                studentData[key] = value;
+
+            }
+
+        });
+
+
+        // Save registration data
+        localStorage.setItem(
+            "studentData",
+            JSON.stringify(studentData)
+        );
+
+
+        // Go directly to login page
+        window.location.href = "login.html";
+
+    });
+
+</script>
+
+</body>
+
+</html>
+
