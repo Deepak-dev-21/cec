@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Map</title>
+</head>
+
+<body>
+
+    <h1>IMAGE MAP</h1>
+
+    <img src="image.jpg" usemap="#mymap" width="600" height="400">
+
+    <map name="mymap">
+
+        <!-- Circle -->
+        <area shape="circle"
+              coords="150,100,60"
+              href="https://www.google.com"
+              alt="Circle">
+
+        <!-- Rectangle -->
+        <area shape="rect"
+              coords="250,50,400,150"
+              href="https://www.wikipedia.org"
+              alt="Rectangle">
+
+        <!-- Polygon -->
+        <area shape="poly"
+              coords="450,200,520,100,580,200,530,300"
+              href="https://www.youtube.com"
+              alt="Polygon">
+
+    </map>
+
+</body>
+</html>
