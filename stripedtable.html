@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Striped Table Using CSS</title>
+    <style>
+        #student {
+            width: 70%;
+            font-family: Arial, sans-serif;
+            border-collapse: collapse;
+        }
+
+        #student th {
+            padding: 12px;
+            text-align: left;
+            background-color: blue;
+            color: white;
+            border: 1px solid black;
+        }
+
+        #student td {
+            padding: 10px;
+            border: 1px solid black;
+        }
+
+        #student tr {
+            border: 1px solid black;
+        }
+
+        #student tr:nth-child(even) {
+            background-color: lightgray;
+        }
+
+        #student tr:hover {
+            background-color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Details</h2>
+
+    <table id="student">
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Arun</td>
+            <td>BCA</td>
+            <td>85</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Rahul</td>
+            <td>BCA</td>
+            <td>78</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Amal</td>
+            <td>BCA</td>
+            <td>90</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Vishnu</td>
+            <td>BCA</td>
+            <td>82</td>
+        </tr>
+    </table>
+
+</body>
+</html>
