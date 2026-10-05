@@ -1,0 +1,21 @@
+
+p {
+    color: red;
+    background-color: lightyellow;
+}
+
+#selector2 {
+    color: blue;
+    background-color: lightgreen;
+}
+
+
+.selector3 {
+    color: green;
+    background-color: lightblue;
+}
+
+
+* {
+    font-family: Arial;
+}
