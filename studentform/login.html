@@ -200,11 +200,10 @@ document
     .getElementById("loginForm")
     .addEventListener("submit", function(event) {
 
-        // Stop normal form submission
+     
         event.preventDefault();
 
 
-        // Get username and password
         const username =
             document.getElementById("username").value.trim();
 
@@ -216,7 +215,7 @@ document
             document.getElementById("message");
 
 
-        // Check empty fields
+      
         if (
             username === "" ||
             password === ""
@@ -231,21 +230,21 @@ document
         }
 
 
-        // Save username
+   
         localStorage.setItem(
             "username",
             username
         );
 
 
-        // Show successful login
+      
         message.textContent =
             "Login successful!";
 
         message.className = "success";
 
 
-        // Clear the form
+     
         document.getElementById("loginForm").reset();
 
     });
