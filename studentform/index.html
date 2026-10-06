@@ -22,7 +22,6 @@
 
     <form id="registrationForm">
 
-        <!-- ================= PERSONAL INFORMATION ================= -->
 
         <h2>Personal Information</h2>
 
@@ -86,7 +85,6 @@
         </div>
 
 
-        <!-- ================= CONTACT INFORMATION ================= -->
 
         <h2>Contact Information</h2>
 
@@ -118,7 +116,7 @@
         >
 
 
-        <!-- ================= ADDRESS ================= -->
+      
 
         <h2>Address</h2>
 
@@ -196,7 +194,6 @@
         >
 
 
-        <!-- ================= ACADEMIC QUALIFICATION ================= -->
 
         <h2>Academic Qualification</h2>
 
@@ -248,7 +245,7 @@
         >
 
 
-        <!-- ================= COURSE SELECTION ================= -->
+     
 
         <h2>Course Selection</h2>
 
@@ -289,7 +286,6 @@
         </select>
 
 
-        <!-- ================= ACCOUNT DETAILS ================= -->
 
         <h2>Account Details</h2>
 
@@ -319,7 +315,6 @@
         >
 
 
-        <!-- ================= DOCUMENT UPLOAD ================= -->
 
         <h2>Document Upload</h2>
 
@@ -347,7 +342,7 @@
         >
 
 
-        <!-- ================= TRANSFER CERTIFICATE ================= -->
+  
 
         <h2>Transfer Certificate</h2>
 
@@ -360,9 +355,6 @@
             id="tc_date"
             name="tc_date"
         >
-
-
-        <!-- ================= BUTTONS ================= -->
 
         <div class="buttons">
 
@@ -393,11 +385,10 @@ document
     .getElementById("registrationForm")
     .addEventListener("submit", function(event) {
 
-        // Stop normal form submission
         event.preventDefault();
 
 
-        // Get password values
+      
         const password =
             document.getElementById("password").value;
 
@@ -405,7 +396,7 @@ document
             document.getElementById("confirm_password").value;
 
 
-        // Check whether passwords match
+       
         if (password !== confirmPassword) {
 
             alert("Passwords do not match!");
@@ -414,11 +405,9 @@ document
         }
 
 
-        // Create FormData
         const formData = new FormData(this);
 
 
-        // Create student object
         const studentData = {};
 
 
@@ -455,14 +444,13 @@ document
         });
 
 
-        // Save registration data
         localStorage.setItem(
             "studentData",
             JSON.stringify(studentData)
         );
 
 
-        // Go directly to login page
+     
         window.location.href = "login.html";
 
     });
