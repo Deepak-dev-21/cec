@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flower Image Map</title>
+</head>
+
+<body>
+
+    <h1>FLOWER PLANT IMAGE MAP</h1>
+
+    <p>Click on the flower, leaf, or stem.</p>
+
+    <img src="images.jpeg" usemap="#plant"
+         width="400" height="400">
+
+    <map name="plant">
+
+      
+        <area shape="circle"
+              coords="200,80,50"
+              href="#"
+              onclick="show('Flower: It produces seeds for reproduction.'); return false;">
+
+        <area shape="rect"
+              coords="230,150,330,220"
+              href="#"
+              onclick="show('Leaf: It prepares food by photosynthesis.'); return false;">
+
+       
+        <area shape="poly"
+              coords="190,130,210,130,220,350,190,350"
+              href="#"
+              onclick="show('Stem: It supports the plant and transports water.'); return false;">
+
+    </map>
+
+    <h3 id="info">Information will appear here.</h3>
+
+    <script>
+        function show(message) {
+            document.getElementById("info").innerHTML = message;
+        }
+    </script>
+
+</body>
+</html>

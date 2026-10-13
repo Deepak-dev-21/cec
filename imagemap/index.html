@@ -1,0 +1,37 @@
+<<!DOCTYPE html>
+<html>
+<head>
+    <title>Flower Image Map</title>
+</head>
+
+<body>
+
+    <h1>FLOWER PLANT IMAGE MAP</h1>
+
+    <p>Click on the flower, leaf, or stem.</p>
+
+    <img src="images.jpeg" usemap="#plant"
+         width="400" height="400">
+
+    <map name="plant">
+
+        <area shape="circle"
+              coords="200,80,50"
+              href="flower.html"
+              alt="Flower">
+
+        <area shape="rect"
+              coords="230,150,330,220"
+              href="leaf.html"
+              alt="Leaf">
+
+        <area shape="poly"
+              coords="190,130,210,130,220,350,190,350"
+              href="stem.html"
+              alt="Stem">
+
+    </map>
+
+</body>
+</html>
+
