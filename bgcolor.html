@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Color Changer</title>
+
+    <style>
+        body {
+            text-align: center;
+            padding-top: 100px;
+            font-family: Arial;
+            transition: background-color 0.5s;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Background Color Changer</h1>
+
+    <button id="myButton">Click Me</button>
+
+    <script>
+
+        let button = document.getElementById("myButton");
+
+
+        button.addEventListener("click", function() {
+            document.body.style.backgroundColor = "red";
+        });
+
+        
+        button.addEventListener("dblclick", function() {
+            document.body.style.backgroundColor = "green";
+        });
+
+    </script>
+
+</body>
+</html>
+
+
+
