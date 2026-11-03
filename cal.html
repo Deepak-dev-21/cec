@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Year Calendar</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            text-align: center;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #calendar {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .month {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .days {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 5px;
+        }
+
+        .days div {
+            padding: 8px 0;
+        }
+
+        .today {
+            background: blue;
+            color: white;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Year Calendar</h2>
+
+    <input type="number" id="year" placeholder="Enter Year">
+
+    <button onclick="showCalendar()">Search</button>
+
+    <div id="calendar"></div>
+
+<script>
+
+function showCalendar() {
+
+    let year = Number(document.getElementById("year").value);
+
+    if (!year || year < 1) {
+        alert("Enter a valid year");
+        return;
+    }
+
+    let calendar = document.getElementById("calendar");
+
+    calendar.innerHTML = "";
+
+    let months = [
+        "January", "February", "March",
+        "April", "May", "June",
+        "July", "August", "September",
+        "October", "November", "December"
+    ];
+
+    months.forEach((month, index) => {
+
+        let firstDay = new Date(year, index, 1).getDay();
+
+        let lastDate = new Date(year, index + 1, 0).getDate();
+
+        let html = `<div class="month">
+            <h3>${month} ${year}</h3>
+            <div class="days">`;
+
+        ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+        .forEach(day => {
+            html += `<div><b>${day}</b></div>`;
+        });
+
+        for (let i = 0; i < firstDay; i++) {
+            html += `<div></div>`;
+        }
+
+        for (let i = 1; i <= lastDate; i++) {
+            html += `<div>${i}</div>`;
+        }
+
+        html += `</div></div>`;
+
+        calendar.innerHTML += html;
+
+    });
+}
+
+</script>
+
+</body>
+</html>
+
+
