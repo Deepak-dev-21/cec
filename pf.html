@@ -1,0 +1,83 @@
+<!D```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String and Math Functions</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #74ebd5, #acb6e5);
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            width: 60%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px gray;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333399;
+        }
+
+        h2 {
+            background-color: #333399;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        p {
+            background-color: #f0f4ff;
+            padding: 10px;
+            border-left: 4px solid #333399;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>JavaScript Functions</h1>
+
+<h2>String Functions</h2>
+
+<script>
+
+var str = "Hello JavaScript";
+
+document.write("<p>Original String: " + str + "</p>");
+document.write("<p>Length: " + str.length + "</p>");
+document.write("<p>Uppercase: " + str.toUpperCase() + "</p>");
+document.write("<p>Lowercase: " + str.toLowerCase() + "</p>");
+document.write("<p>Character at position 1: " + str.charAt(1) + "</p>");
+document.write("<p>Substring: " + str.substring(0,5) + "</p>");
+
+document.write("<h2>Math Functions</h2>");
+
+var num = 16.7;
+
+document.write("<p>Number: " + num + "</p>");
+document.write("<p>Round: " + Math.round(num) + "</p>");
+document.write("<p>Ceil: " + Math.ceil(num) + "</p>");
+document.write("<p>Floor: " + Math.floor(num) + "</p>");
+document.write("<p>Square Root: " + Math.sqrt(25) + "</p>");
+document.write("<p>Power: " + Math.pow(2,3) + "</p>");
+document.write("<p>Absolute: " + Math.abs(-10) + "</p>");
+document.write("<p>Random Number: " + Math.random() + "</p>");
+
+</script>
+
+</div>
+
+</body>
+</html>
+```
